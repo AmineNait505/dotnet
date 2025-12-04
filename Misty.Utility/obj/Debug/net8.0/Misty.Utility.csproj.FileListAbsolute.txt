@@ -1,0 +1,11 @@
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\bin\Debug\net8.0\Misty.Utility.deps.json
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\bin\Debug\net8.0\Misty.Utility.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\bin\Debug\net8.0\Misty.Utility.pdb
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\Misty.Utility.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\Misty.Utility.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\Misty.Utility.AssemblyInfo.cs
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\Misty.Utility.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\Misty.Utility.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\refint\Misty.Utility.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\Misty.Utility.pdb
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.Utility\obj\Debug\net8.0\ref\Misty.Utility.dll

@@ -1,0 +1,33 @@
+@using Misty.Models
+
+@{
+    Layout = "~/Views/Shared/_PublicLayout.cshtml";
+}
+
+@model Album
+
+<div class="row">
+
+    <div class="col-md-4">
+        @if (!string.IsNullOrEmpty(Model.CoverImageUrl))
+        {
+        <img src="@Model.CoverImageUrl" class="img-fluid rounded" />
+        }
+    </div>
+
+    <div class="col-md-8">
+
+        <h2>@Model.Title</h2>
+
+        <p><strong>Artist:</strong> @Model.Artist?.Name</p>
+        <p><strong>Genre:</strong> @Model.Genre?.Name</p>
+        <p><strong>Price:</strong> @Model.Price.ToString("C")</p>
+        <p><strong>Release Date:</strong> @Model.ReleaseDate.ToString("yyyy-MM-dd")</p>
+
+        <hr />
+
+        <a asp-action="Albums" class="btn btn-secondary">Back To Albums</a>
+
+    </div>
+
+</div>

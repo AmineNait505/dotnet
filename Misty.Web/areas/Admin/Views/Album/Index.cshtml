@@ -1,0 +1,51 @@
+@using Misty.Models
+
+@{
+    Layout = "~/Areas/Admin/Views/Shared/_AdminLayout.cshtml";
+}
+
+@model IEnumerable<Album>
+
+    <div class="container mt-4">
+
+        <div class="d-flex justify-content-between mb-3">
+            <h2>Albums</h2>
+            <a asp-action="Upsert" class="btn btn-primary">Add Album</a>
+        </div>
+
+        <table class="table table-bordered table-hover">
+            <thead class="table-dark">
+                <tr>
+                    <th>Cover</th>
+                    <th>Title</th>
+                    <th>Artist</th>
+                    <th>Genre</th>
+                    <th></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @if (!string.IsNullOrEmpty(item.CoverImageUrl))
+                        {
+                        <img src="@item.CoverImageUrl" width="60" height="60" class="rounded" />
+                        }
+                    </td>
+
+                    <td>@item.Title</td>
+                    <td>@item.Artist?.Name</td>
+                    <td>@item.Genre?.Name</td>
+
+                    <td class="text-end">
+                        <a asp-action="Upsert" asp-route-id="@item.Id" class="btn btn-sm btn-warning me-2">Edit</a>
+                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+            </tbody>
+
+        </table>
+    </div>

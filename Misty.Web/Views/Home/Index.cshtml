@@ -1,0 +1,33 @@
+﻿@using Misty.Models
+
+@{
+    Layout = "~/Views/Shared/_PublicLayout.cshtml";
+}
+
+@model IEnumerable<Album>
+
+    <h2 class="mb-4">Latest Albums</h2>
+
+    <div class="row">
+        @foreach (var album in Model)
+    {
+        <div class="col-md-4 mb-4">
+            <div class="card">
+
+                @if (!string.IsNullOrEmpty(album.CoverImageUrl))
+                {
+                <img src="@album.CoverImageUrl" class="card-img-top" style="height:250px;object-fit:cover;" />
+                }
+
+                <div class="card-body">
+                    <h5>@album.Title</h5>
+                    <p class="text-muted">@album.Artist?.Name</p>
+
+                    <a asp-action="Details" asp-route-id="@album.Id" class="btn btn-primary btn-sm">
+                        View Details
+                    </a>
+                </div>
+            </div>
+        </div>
+    }
+    </div>

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Misty.DataAccess\Misty.DataAccess.csproj" />
+    <ProjectReference Include="..\Misty.Models\Misty.Models.csproj" />
+    <ProjectReference Include="..\Misty.Utility\Misty.Utility.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+</Project>

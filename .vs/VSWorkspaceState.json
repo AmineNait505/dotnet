@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Misty.DataAccess",
+    "\\Misty.Web",
+    "\\Misty.Web\\areas",
+    "\\Misty.Web\\areas\\Admin",
+    "\\Misty.Web\\areas\\Admin\\Views\\Album",
+    "\\Misty.Web\\areas\\Admin\\Views\\Shared",
+    "\\Misty.Web\\Controllers",
+    "\\Misty.Web\\Views\\Account",
+    "\\Misty.Web\\Views\\Home"
+  ],
+  "SelectedNode": "\\Misty.Web\\Controllers\\HomeController.cs",
+  "PreviewInSolutionExplorer": false
+}

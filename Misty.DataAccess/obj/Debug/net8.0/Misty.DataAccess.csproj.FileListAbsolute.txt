@@ -1,0 +1,17 @@
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\bin\Debug\net8.0\Misty.DataAccess.deps.json
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\bin\Debug\net8.0\Misty.DataAccess.runtimeconfig.json
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\bin\Debug\net8.0\Misty.DataAccess.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\bin\Debug\net8.0\Misty.DataAccess.pdb
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\bin\Debug\net8.0\Misty.Models.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\bin\Debug\net8.0\Misty.Models.pdb
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.AssemblyInfo.cs
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.Da.05175FFA.Up2Date
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\refint\Misty.DataAccess.dll
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.pdb
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\Misty.DataAccess.genruntimeconfig.cache
+C:\Users\Asus\Desktop\dotnet\MistyMusicCatalog\Misty.DataAccess\obj\Debug\net8.0\ref\Misty.DataAccess.dll
